@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartedEdApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4388f5ca8ba2455eddd6375d5d881d67e6898e68")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ccab23d5bbbc5421f9c8c72636499ffa2763f34c")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartedEdApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartedEdApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

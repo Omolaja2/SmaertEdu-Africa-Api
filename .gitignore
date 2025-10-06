@@ -1,0 +1,32 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider IDE files
+.idea/
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Publish output
+*.Publish.xml
+
+# Logs
+*.log
+
+# Environment / secrets
+appsettings.Development.json
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
